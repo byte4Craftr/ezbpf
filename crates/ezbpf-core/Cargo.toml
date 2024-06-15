@@ -2,6 +2,7 @@
 name = "ezbpf-core"
 version = "0.1.0"
 edition = "2021"
+authors = ["Dean Little <@deanmlittle>"]
 
 [lib]
 name = "ezbpf_core"
